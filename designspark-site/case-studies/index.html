@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Studies · DesignSpark Studio</title>
+<meta name="description" content="Three case studies from DesignSpark Studio: a restaurant website, a clinic landing page and a website quote calculator. Problem, process, design decisions and results.">
+<meta name="theme-color" content="#09090B">
+<link rel="icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090B;--s1:#0F0F12;--s2:#141418;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--text:#FAFAFA;--muted:#A1A1AA;--dim:#71717A;--og:linear-gradient(135deg,#FFD36E,#FF8A3D);--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Geist,Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(700px 500px at 85% -5%,rgba(255,138,61,.12),transparent 60%),radial-gradient(600px 500px at 0% 40%,rgba(120,90,255,.07),transparent 60%)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1080px,90%);margin:0 auto}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;padding-right:.06em}
+.og{background:var(--og);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:14px;white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-w{background:#FAFAFA;color:#09090B}
+.btn-g{border:1px solid var(--line2)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:40;width:min(1000px,calc(100% - 24px));display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 18px;border-radius:999px;background:rgba(15,15,18,.8);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:17px}
+.logo img{width:28px;height:28px}
+.nav-links{display:flex;gap:4px}
+.nav-links a{font-size:14px;color:var(--muted);padding:8px 14px;border-radius:999px}
+.nav-links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+
+.top{padding:150px 0 30px}
+.top h1{font-size:clamp(42px,7vw,84px);line-height:1;letter-spacing:-3px;font-weight:700;margin:22px 0 18px}
+.top p{color:var(--muted);font-size:19px;max-width:640px}
+.toc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.toc a{border:1px solid var(--line);border-radius:18px;padding:18px;background:var(--s1);transition:border-color .2s}
+.toc a:hover{border-color:var(--line2)}
+.toc small{color:var(--dim);font-size:12px;letter-spacing:1.4px;text-transform:uppercase;font-weight:600}
+.toc b{display:block;font-size:18px;margin-top:4px;letter-spacing:-.3px}
+.toc span{color:var(--muted);font-size:14px}
+
+.cs{padding:90px 0 40px;border-top:1px solid var(--line);margin-top:70px}
+.cs-head .num{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;color:var(--dim)}
+.cs-head h2{font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-2px;font-weight:700;margin:8px 0 14px}
+.cs-head p.sum{color:var(--muted);font-size:19px;max-width:720px}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:34px 0;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.015)}
+.meta div{padding:18px 20px;border-right:1px solid var(--line)}
+.meta div:last-child{border-right:0}
+.meta small{display:block;color:var(--dim);font-size:12px;letter-spacing:1.2px;text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.meta b{font-size:15px;font-weight:600}
+.hero-shot{border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);box-shadow:0 40px 100px -30px rgba(0,0,0,.8)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:56px}
+.blk h3{font-size:13px;color:#FFD36E;letter-spacing:1.6px;text-transform:uppercase;font-weight:600;margin-bottom:10px}
+.blk p,.blk li{color:#D4D4D8;font-size:16px}
+.blk ul{padding-left:18px;display:grid;gap:7px}
+.blk + .blk{margin-top:34px}
+.decisions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:50px}
+.dc{background:linear-gradient(180deg,var(--s2),var(--s1));border:1px solid var(--line);border-radius:18px;padding:22px}
+.dc i{font-style:normal;font-size:22px}
+.dc b{display:block;margin:10px 0 6px;font-size:17px;letter-spacing:-.2px}
+.dc p{color:var(--muted);font-size:14.5px}
+.shots{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:40px;align-items:start}
+.shots figure{border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:#111}
+.shots figcaption{font-size:13px;color:var(--dim);padding:10px 14px;background:var(--s1)}
+.results{margin-top:50px;border:1px solid rgba(255,138,61,.3);border-radius:var(--r);padding:30px;background:linear-gradient(180deg,rgba(255,138,61,.07),rgba(255,138,61,.015))}
+.results h3{font-size:22px;letter-spacing:-.4px;margin-bottom:18px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rgrid b{display:block;font-size:30px;letter-spacing:-1px;line-height:1.1}
+.rgrid span{color:var(--muted);font-size:14px}
+.learn{margin-top:22px;color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:18px}
+.learn b{color:var(--text)}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.note{color:var(--dim);font-size:13px;margin-top:70px;text-align:center}
+
+footer{padding:60px 0 40px;color:var(--dim);font-size:14px;border-top:1px solid var(--line);margin-top:60px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+ .nav-links{display:none}
+ .toc,.decisions,.rgrid{grid-template-columns:1fr}
+ .grid2,.shots{grid-template-columns:1fr;gap:28px}
+ .meta{grid-template-columns:1fr 1fr}.meta div:nth-child(2){border-right:0}.meta div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media (max-width:560px){
+ .top{padding:110px 0 20px}.top h1{letter-spacing:-2px}
+ .cs{padding:60px 0 20px;margin-top:50px}
+ .results{padding:22px}
+ .shots figure.ph{max-width:280px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+ <a href="../" class="logo"><img src="../img/icon.png" alt="">DesignSpark</a>
+ <nav class="nav-links"><a href="#restaurant">Restaurant</a><a href="#landing">Landing page</a><a href="#calculator">Calculator</a></nav>
+ <a class="btn btn-w" href="../">← Back to home</a>
+</header>
+
+<main class="wrap">
+ <section class="top">
+  <div class="eyebrow">✦ Case studies</div>
+  <h1>How I <span class="serif og">think</span> and build</h1>
+  <p>Three projects, start to finish: the problem, the goal, my process, the design decisions and the final result.</p>
+  <div class="toc">
+   <a href="#restaurant"><small>01 · Restaurant website</small><b>Sultan Istanbul</b><span>Menu & WhatsApp ordering</span></a>
+   <a href="#landing"><small>02 · Landing page</small><b>BrightSmile Dental</b><span>Built in under 24 hours</span></a>
+   <a href="#calculator"><small>03 · Website calculator</small><b>Instant Quote</b><span>Tested and debugged</span></a>
+  </div>
+ </section>
+
+ <!-- 1 -->
+ <section class="cs" id="restaurant">
+  <div class="cs-head">
+   <span class="num">Case study 01</span>
+   <h2>Sultan Istanbul: a restaurant website that <span class="serif og">takes orders</span></h2>
+   <p class="sum">A full restaurant website for a Turkish restaurant on GT Road, Haripur, where customers browse the whole menu and send their order straight to WhatsApp.</p>
+  </div>
+  <div class="meta">
+   <div><small>Type</small><b>Restaurant website</b></div>
+   <div><small>Role</small><b>Design & development</b></div>
+   <div><small>Tools</small><b>HTML · CSS · JavaScript</b></div>
+   <div><small>Status</small><b>Concept · live online</b></div>
+  </div>
+  <div class="hero-shot"><img src="../img/sultan-istanbul.jpg" alt="Sultan Istanbul website on laptop and phone" width="1280" height="769"></div>
+
+  <div class="grid2">
+   <div>
+    <div class="blk"><h3>The problem</h3><p>Like many local restaurants, the menu lived only in Facebook photos and on paper. Customers had to call to ask prices, orders were taken by phone, and delivery apps take a large commission on every order.</p></div>
+    <div class="blk"><h3>The goal</h3><p>Let a hungry customer on a phone find a dish, see the price and place an order in under a minute, without calling and without a commission app.</p></div>
+   </div>
+   <div>
+    <div class="blk"><h3>My process</h3>
+     <ul>
+      <li><b>Research:</b> collected the full menu, prices and photos, and studied what customers ask most (prices, location, timings).</li>
+      <li><b>Structure:</b> hero → signature platters → full menu by category → gallery → location & booking.</li>
+      <li><b>Build:</b> menu stored as data, so prices can be updated in one place.</li>
+      <li><b>Ordering:</b> a cart that turns into a ready-to-send WhatsApp message with items, total, name and address.</li>
+      <li><b>Testing:</b> checked on small and large phones, tablet and desktop.</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+
+  <div class="decisions">
+   <div class="dc"><i>🎨</i><b>Ottoman palace feel</b><p>Deep maroon, gold and serif headings match the restaurant's Turkish interior and feel premium.</p></div>
+   <div class="dc"><i>📱</i><b>Thumb-friendly bar</b><p>A fixed bottom bar on phones: Menu, Map, Call and Order are always one tap away.</p></div>
+   <div class="dc"><i>اردو</i><b>Bilingual name</b><p>The name appears in English and Urdu, so it feels local and familiar to Haripur customers.</p></div>
+  </div>
+
+  <div class="shots">
+   <figure><img src="../img/cs/sultan-menu.jpg" alt="Sultan Istanbul menu section" loading="lazy"><figcaption>Signature platters with prices and "Add" buttons</figcaption></figure>
+   <figure class="ph"><img src="../img/cs/sultan-mob.jpg" alt="Sultan Istanbul on a phone" loading="lazy"><figcaption>Mobile view with the order bar</figcaption></figure>
+  </div>
+
+  <div class="results">
+   <h3>The result</h3>
+   <div class="rgrid">
+    <div><b>120+</b><span>dishes with prices, in 7 menu categories</span></div>
+    <div><b>2 taps</b><span>from dish to a WhatsApp order</span></div>
+    <div><b>0%</b><span>commission on orders</span></div>
+   </div>
+   <p class="learn"><b>What I learned:</b> for local businesses, the fastest path to the order matters more than fancy effects. Every extra screen loses customers.</p>
+  </div>
+  <div class="links"><a class="btn btn-w" href="https://sultan-istanbul-haripur.pages.dev/" target="_blank" rel="noopener">View live website ↗</a></div>
+ </section>
+
+ <!-- 2 -->
+ <section class="cs" id="landing">
+  <div class="cs-head">
+   <span class="num">Case study 02</span>
+   <h2>BrightSmile Dental: a landing page that <span class="serif og">books visits</span></h2>
+   <p class="sum">A one-page website for a family dental clinic, designed with a single goal: turn visitors into consultation requests.</p>
+  </div>
+  <div class="meta">
+   <div><small>Type</small><b>Landing page</b></div>
+   <div><small>Role</small><b>Design & development</b></div>
+   <div><small>Timeline</small><b>Under 24 hours</b></div>
+   <div><small>Status</small><b>Demo project</b></div>
+  </div>
+  <div class="hero-shot"><img src="../img/brightsmile-dental.jpg" alt="BrightSmile dental landing page" width="1280" height="769"></div>
+
+  <div class="grid2">
+   <div>
+    <div class="blk"><h3>The problem</h3><p>Many people are nervous about the dentist. Clinic websites are often slow, full of text and hide the booking button, so visitors leave before they call.</p></div>
+    <div class="blk"><h3>The goal</h3><p>Make the clinic feel calm and trustworthy, and make booking a free consultation the obvious next step, from every part of the page.</p></div>
+   </div>
+   <div>
+    <div class="blk"><h3>My process</h3>
+     <ul>
+      <li><b>One goal, one action:</b> "Book a free consultation" repeated at the top, middle and end.</li>
+      <li><b>Trust first:</b> rating, years of care and "pain-free" placed right next to the headline.</li>
+      <li><b>Short sections:</b> services, why us, clear aligners offer, reviews, booking form.</li>
+      <li><b>Simple form:</b> only 4 fields (name, phone, service, day) so it takes seconds.</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+
+  <div class="decisions">
+   <div class="dc"><i>🩵</i><b>Calm teal & white</b><p>Soft colours feel clean and medical without feeling cold or scary.</p></div>
+   <div class="dc"><i>😁</i><b>A real smile up front</b><p>A happy patient photo shows the result people want, not dental tools.</p></div>
+   <div class="dc"><i>🏷️</i><b>Floating info chips</b><p>"Open Saturdays" and "Pain-free treatment" answer common worries at a glance.</p></div>
+  </div>
+
+  <div class="shots">
+   <figure><img src="../img/cs/dental-desk.jpg" alt="BrightSmile desktop hero" loading="lazy"><figcaption>Desktop: headline, trust stats and the main button</figcaption></figure>
+   <figure class="ph"><img src="../img/cs/dental-mob.jpg" alt="BrightSmile on a phone" loading="lazy"><figcaption>Mobile layout</figcaption></figure>
+  </div>
+
+  <div class="results">
+   <h3>The result</h3>
+   <div class="rgrid">
+    <div><b>3×</b><span>booking button on every scroll</span></div>
+    <div><b>4 fields</b><span>in the booking form</span></div>
+    <div><b>&lt; 24h</b><span>from brief to finished page</span></div>
+   </div>
+   <p class="learn"><b>What I learned:</b> a landing page works best when every section answers one doubt and points back to one action.</p>
+  </div>
+ </section>
+
+ <!-- 3 -->
+ <section class="cs" id="calculator">
+  <div class="cs-head">
+   <span class="num">Case study 03</span>
+   <h2>Instant Quote: a website calculator, <span class="serif og">tested to the last number</span></h2>
+   <p class="sum">Embeddable calculators (cleaning quote, marketing ROI, calorie & macros) that give website visitors a live price, with no monthly plugin fees.</p>
+  </div>
+  <div class="meta">
+   <div><small>Type</small><b>Website widget</b></div>
+   <div><small>Role</small><b>Design, code & testing</b></div>
+   <div><small>Works on</small><b>WordPress · Shopify · Wix</b></div>
+   <div><small>Status</small><b>Live demo</b></div>
+  </div>
+  <div class="hero-shot"><img src="../img/calc-quote.jpg" alt="Instant quote calculator" width="900" height="500"></div>
+
+  <div class="grid2">
+   <div>
+    <div class="blk"><h3>The problem</h3><p>Service businesses lose leads when visitors can't see a price. Ready-made calculator plugins cost $30–60 every month and look generic.</p></div>
+    <div class="blk"><h3>The goal</h3><p>A custom calculator the business owns forever, that matches its brand, shows the price instantly and works on any website platform.</p></div>
+   </div>
+   <div>
+    <div class="blk"><h3>My process</h3>
+     <ul>
+      <li><b>Pricing logic:</b> base price + size + rooms, frequency discounts and add-ons, with an itemised breakdown.</li>
+      <li><b>Interaction:</b> custom sliders and animated totals so the price feels alive.</li>
+      <li><b>Testing:</b> every result checked by hand against the formula.</li>
+      <li><b>Bug fixing:</b> testing found and fixed 3 real bugs (below).</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+
+  <div class="decisions">
+   <div class="dc"><i>🐞</i><b>Unit toggle bug</b><p>Clicking "lbs" twice converted the weight again (180 → 350 lbs). Fixed so active buttons are ignored and exact values are kept.</p></div>
+   <div class="dc"><i>🐞</i><b>Animation bug</b><p>On some phones the counting animation produced a huge wrong number. Fixed the timer so it can never run backwards.</p></div>
+   <div class="dc"><i>🐞</i><b>Small screens</b><p>With large phone text, the calculator was cut off. Rebuilt the layout to fit every width from 240px to 1280px.</p></div>
+  </div>
+
+  <div class="shots">
+   <figure><img src="../img/cs/calc-roi.jpg" alt="Marketing ROI calculator" loading="lazy"><figcaption>Marketing ROI: visitors → orders → revenue and profit</figcaption></figure>
+   <figure class="ph"><img src="../img/cs/calc-mob.jpg" alt="Quote calculator on a phone" loading="lazy"><figcaption>Mobile layout</figcaption></figure>
+  </div>
+
+  <div class="results">
+   <h3>The result</h3>
+   <div class="rgrid">
+    <div><b>3</b><span>working calculators in one widget</span></div>
+    <div><b>$0</b><span>monthly fees for the business</span></div>
+    <div><b>240–1280px</b><span>tested screen widths</span></div>
+   </div>
+   <p class="learn"><b>What I learned:</b> testing with real devices and real numbers matters. Two of the three bugs only appeared on actual phones, not on my desktop.</p>
+  </div>
+  <div class="links"><a class="btn btn-w" href="../calculators/">Try the live calculator ↗</a></div>
+ </section>
+
+ <p class="note">Sultan Istanbul is a concept website built for a local restaurant to demonstrate my work. BrightSmile Dental and the calculators are demo projects.</p>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a href="../" class="logo"><img src="../img/icon.png" alt="">DesignSpark Studio</a>
+  <div>© 2026 DesignSpark Studio · Majid Khan · Pakistan</div>
+ </div>
+</footer>
+</body>
+</html>

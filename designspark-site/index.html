@@ -149,6 +149,27 @@ h1 .serif{letter-spacing:-2px}
 .note{margin-top:22px;color:var(--dim);font-size:13px}
 
 .hero-stage{height:440px}
+/* case studies */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.case{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--s1);transition:border-color .25s,transform .25s,opacity .8s}
+.case:hover{border-color:var(--line2);transform:translateY(-3px)}
+.case .im{aspect-ratio:16/10;overflow:hidden}.case .im img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.case:hover .im img{transform:scale(1.05)}
+.case .body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.case small{color:var(--dim);font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:600}
+.case h3{font-size:22px;letter-spacing:-.5px;margin:6px 0 6px}
+.case p{color:var(--muted);font-size:15px;flex:1}
+.case .read{margin-top:16px;color:#FFD36E;font-weight:600;font-size:14px}
+/* testimonials */
+.tests{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
+.tst{position:relative;background:linear-gradient(180deg,var(--s2),var(--s1));border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.tst .smp{position:absolute;top:18px;right:18px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--dim);border:1px dashed var(--line2);border-radius:999px;padding:2px 9px}
+.tst .stars{color:#FFD36E;letter-spacing:2px;font-size:15px}
+.tst blockquote{font-size:17px;line-height:1.5;margin:12px 0 20px;flex:1;letter-spacing:-.2px}
+.tst figcaption{display:flex;align-items:center;gap:12px}
+.tst figcaption i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;background:var(--og);color:#09090B}
+.tst figcaption b{display:block;font-size:15px}.tst figcaption span span{color:var(--dim);font-size:13px}
+.tst figcaption>span{color:var(--dim);font-size:13px;line-height:1.35}
 /* process */
 .steps{margin-top:56px;border-top:1px solid var(--line)}
 .step{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:24px;padding:30px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:padding .3s,opacity .8s,transform .8s}
@@ -197,6 +218,7 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
  .rail .work{flex-basis:calc((100% - 18px)/2)}
  #cv .rail .work{flex-basis:calc((100% - 36px)/3)}
  .why{grid-template-columns:1fr}
+ .cases,.tests{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto}
  .step{grid-template-columns:70px 1fr}.step p{grid-column:2}
  .facts{grid-template-columns:repeat(2,1fr)}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
  .hero-stage{height:420px}
@@ -234,7 +256,7 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
 
 <header class="nav" id="nav">
  <a href="#" class="logo"><img src="img/icon.png" alt="">DesignSpark</a>
- <nav class="nav-links"><a href="#services">Services</a><a href="#work">Work</a><a href="#calc">Live demo</a><a href="#faq">FAQ</a></nav>
+ <nav class="nav-links"><a href="#services">Services</a><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#testimonials">Reviews</a><a href="#calc">Live demo</a></nav>
  <a class="btn btn-w" href="https://www.fiverr.com/designsparkpk1" target="_blank" rel="noopener">Hire me <span class="arrow">→</span></a>
 </header>
 
@@ -379,6 +401,37 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
  </div>
 </section>
 
+<section id="case-studies">
+ <div class="wrap">
+  <div class="head rv">
+   <div class="eyebrow">✦ Case studies</div>
+   <h2>The story behind <span class="serif og">the work</span></h2>
+   <p class="lead">Problem, process, design decisions and results for three projects.</p>
+  </div>
+  <div class="cases">
+   <a class="case rv" href="case-studies/#restaurant"><div class="im"><img src="img/sultan-istanbul.jpg" alt="Sultan Istanbul case study" loading="lazy" width="1280" height="769"></div><div class="body"><small>01 · Restaurant website</small><h3>Sultan Istanbul</h3><p>A menu customers can order from on WhatsApp in two taps, with zero commission.</p><span class="read">Read case study →</span></div></a>
+   <a class="case rv" href="case-studies/#landing"><div class="im"><img src="img/brightsmile-dental.jpg" alt="BrightSmile case study" loading="lazy" width="1280" height="769"></div><div class="body"><small>02 · Landing page</small><h3>BrightSmile Dental</h3><p>A calm, one-goal page that turns nervous visitors into consultation bookings.</p><span class="read">Read case study →</span></div></a>
+   <a class="case rv" href="case-studies/#calculator"><div class="im"><img src="img/calc-quote.jpg" alt="Instant Quote case study" loading="lazy" width="900" height="500"></div><div class="body"><small>03 · Website calculator</small><h3>Instant Quote</h3><p>Live pricing with no monthly fees, tested on real phones and 3 bugs fixed.</p><span class="read">Read case study →</span></div></a>
+  </div>
+ </div>
+</section>
+
+<section id="testimonials" style="padding-top:40px">
+ <div class="wrap">
+  <div class="head c rv">
+   <div class="eyebrow">✦ Testimonials</div>
+   <h2>What clients <span class="serif og">say</span></h2>
+   <p class="lead">This section shows how client reviews will appear. The reviews below are sample content, not real clients.</p>
+  </div>
+  <div class="tests">
+   <figure class="tst rv"><span class="smp">Sample</span><div class="stars">★★★★★</div><blockquote>"Customers now order straight from our menu on WhatsApp. It looks better than the big chains and we stopped paying app commission."</blockquote><figcaption><i>R</i><span><b>Restaurant owner</b>Restaurant website</span></figcaption></figure>
+   <figure class="tst rv"><span class="smp">Sample</span><div class="stars">★★★★★</div><blockquote>"I sent the details in the morning and had a clean, fast landing page the next day. Communication was quick and clear."</blockquote><figcaption><i>C</i><span><b>Clinic manager</b>Landing page</span></figcaption></figure>
+   <figure class="tst rv"><span class="smp">Sample</span><div class="stars">★★★★★</div><blockquote>"The quote calculator matches our prices exactly and works on our WordPress site. No more monthly plugin fees."</blockquote><figcaption><i>S</i><span><b>Service business owner</b>Website calculator</span></figcaption></figure>
+  </div>
+  <p class="note" style="text-align:center">Sample testimonials for demonstration. Real client reviews from Fiverr will replace them.</p>
+ </div>
+</section>
+
 <section id="process">
  <div class="wrap">
   <div class="head rv">
@@ -430,7 +483,7 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
 <footer>
  <div class="wrap">
   <a href="#" class="logo"><img src="img/icon.png" alt="">DesignSpark Studio</a>
-  <nav><a href="#services">Services</a><a href="#work">Work</a><a href="calculators/">Calculators</a><a href="#faq">FAQ</a></nav>
+  <nav><a href="#services">Services</a><a href="#work">Work</a><a href="case-studies/">Case studies</a><a href="calculators/">Calculators</a><a href="#faq">FAQ</a></nav>
   <div>© 2026 DesignSpark Studio · Majid Khan · Pakistan</div>
  </div>
 </footer>
