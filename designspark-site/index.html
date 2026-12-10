@@ -79,6 +79,11 @@ h1 .serif{letter-spacing:-2px}
 .sv b{display:block;font-size:14px;font-weight:600;letter-spacing:-.2px;line-height:1.25}
 .sv small{color:var(--muted);font-size:12.5px}
 .shot.r img{aspect-ratio:1280/769;object-fit:cover;object-position:left top}
+.contents{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px}
+.contents span{color:var(--dim);font-size:14px;margin-right:6px}
+.contents a{display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 10px;border:1px solid var(--line2);border-radius:999px;font-weight:600;font-size:15px;transition:background .2s,border-color .2s}
+.contents a:hover{background:rgba(255,255,255,.05);border-color:rgba(255,138,61,.5)}
+.contents b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--og);color:#09090B}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.015)}
 .fact{padding:26px 22px;text-align:left;border-right:1px solid var(--line)}
 .fact:last-child{border-right:0}
@@ -136,7 +141,7 @@ h1 .serif{letter-spacing:-2px}
 .rail .work{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start}
 #cv .rail .work{flex-basis:calc((100% - 54px)/4)}
 .cvim{aspect-ratio:3/4!important}
-.demo{margin-top:46px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);box-shadow:0 40px 100px -30px rgba(34,211,238,.25);background:#0B0F19}
+.demo{margin-top:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);box-shadow:0 40px 100px -30px rgba(34,211,238,.25);background:#0B0F19}
 .demo iframe{display:block;width:100%;height:700px;border:0}
 .work{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:var(--s1);border:1px solid var(--line);transition:border-color .25s,opacity .8s,transform .8s}
 .work:hover{border-color:var(--line2)}
@@ -256,7 +261,7 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
 
 <header class="nav" id="nav">
  <a href="#" class="logo"><img src="img/icon.png" alt="">DesignSpark</a>
- <nav class="nav-links"><a href="#services">Services</a><a href="#work">Service samples</a><a href="#case-studies">Case studies</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></nav>
+ <nav class="nav-links"><a href="#work">Service samples</a><a href="#case-studies">Case studies</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></nav>
  <a class="btn btn-w" href="https://www.fiverr.com/designsparkpk1" target="_blank" rel="noopener">Hire me <span class="arrow">→</span></a>
 </header>
 
@@ -287,73 +292,26 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
    <div class="fact"><b>100%</b><span>Mobile responsive</span></div>
    <div class="fact"><b>$0</b><span>Monthly fees</span></div>
   </div>
- </div>
-</section>
-
-
-<section id="services">
- <div class="wrap">
-  <div class="head rv">
-   <div class="eyebrow">Services</div>
-   <h2>Services I offer</h2>
-   <p class="lead">Hand-built with clean code. No heavy page builders, no monthly plugin fees.</p>
-  </div>
-  <div class="bento">
-   <a class="tile t-rest rv" href="#rest">
-    <span class="go">↗</span>
-    <div class="tag">Restaurants & cafes</div>
-    <h3>Restaurant websites that take orders</h3>
-    <p>Online menu with prices, WhatsApp ordering, gallery, deals and Google Maps.</p>
-    <div class="price">from <b>$80</b></div>
-    <div class="pic"><img src="img/zilla-bite.jpg" alt="Restaurant website example" loading="lazy" width="1280" height="769"></div>
-   </a>
-   <div class="tile t-calc rv">
-    <div class="tag">Calculators</div>
-    <h3>Instant quotes on your site</h3>
-    <p>Try it: drag the slider.</p>
-    <div class="mini" aria-label="Live demo calculator">
-     <div class="lab"><span>Property size</span><b id="mv">1,800 sq ft</b></div>
-     <input type="range" id="mr" min="500" max="5000" step="50" value="1800" aria-label="Property size">
-     <small>ESTIMATE</small>
-     <div class="tot" id="mt">$186</div>
-    </div>
-    <div class="price">from <b>$30</b>&nbsp;·&nbsp;<a href="#calc" style="color:#FFD36E">Full demo ↓</a></div>
-   </div>
-   <a class="tile t-land rv" href="#land">
-    <span class="go">↗</span>
-    <div class="tag">Landing pages</div>
-    <h3>Ready in 24 hours</h3>
-    <p>One fast page for clinics, gyms, apps and services.</p>
-    <div class="price">from <b>$25</b></div>
-   </a>
-   <a class="tile t-cv rv" href="#cv">
-    <span class="go">↗</span>
-    <div class="tag">CV & resume</div>
-    <h3>ATS-friendly CVs</h3>
-    <div class="cvs"><img src="img/cv-sample-1.jpg" alt="CV sample" loading="lazy" width="900" height="1273"><img src="img/cv-sample-2.jpg" alt="CV sample" loading="lazy" width="900" height="1273"></div>
-    <div class="price">from <b>$10</b></div>
-   </a>
-   <div class="tile t-wide rv">
-    <div>
-     <div class="tag">Included with every project</div>
-     <h3>The basics, done properly</h3>
-    </div>
-    <div class="chips"><span>Mobile-first</span><span>Fast loading</span><span>SEO-friendly</span><span>Your brand colors</span><span>Source code is yours</span><span>Hosting help</span></div>
-   </div>
+  <div class="contents rv">
+   <span>This portfolio includes</span>
+   <a href="#work"><b>01</b>Service samples</a>
+   <a href="#case-studies"><b>02</b>Case studies</a>
+   <a href="#testimonials"><b>03</b>Testimonials</a>
   </div>
  </div>
 </section>
+
 
 <section id="work">
  <div class="wrap">
   <div class="head rv">
-   <div class="eyebrow">01 · Service samples</div>
+   <div class="eyebrow">01</div>
    <h2>Service samples</h2>
-   <p class="lead">Samples for each service: restaurant websites, landing pages, CVs and a live calculator. Swipe to see more.</p>
+   <p class="lead">Samples of the four services I offer: restaurant websites, landing pages, CV design and website calculators.</p>
   </div>
 
   <div class="row rv" id="rest">
-   <div class="row-h"><h3>Restaurant websites <small>5 projects</small></h3><div class="arrows"><button aria-label="Previous" data-d="-1">←</button><button aria-label="Next" data-d="1">→</button></div></div>
+   <div class="row-h"><h3>Restaurant websites <small>5 samples</small></h3><div class="arrows"><button aria-label="Previous" data-d="-1">←</button><button aria-label="Next" data-d="1">→</button></div></div>
    <div class="rail">
     <div class="work"><div class="im"><img src="img/sultan-istanbul.jpg" alt="Sultan Istanbul website" loading="lazy" width="1280" height="769"></div><div class="meta"><h4>Sultan Istanbul</h4><span>Turkish · ordering</span></div></div>
     <div class="work"><div class="im"><img src="img/zilla-bite.jpg" alt="Zilla Bite website" loading="lazy" width="1280" height="769"></div><div class="meta"><h4>Zilla Bite</h4><span>Steakhouse</span></div></div>
@@ -364,7 +322,7 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
   </div>
 
   <div class="row rv" id="land">
-   <div class="row-h"><h3>Landing pages <small>3 projects</small></h3><div class="arrows"><button aria-label="Previous" data-d="-1">←</button><button aria-label="Next" data-d="1">→</button></div></div>
+   <div class="row-h"><h3>Landing pages <small>3 samples</small></h3><div class="arrows"><button aria-label="Previous" data-d="-1">←</button><button aria-label="Next" data-d="1">→</button></div></div>
    <div class="rail">
     <div class="work"><div class="im"><img src="img/brightsmile-dental.jpg" alt="BrightSmile dental landing page" loading="lazy" width="1280" height="769"></div><div class="meta"><h4>BrightSmile Dental</h4><span>Clinic · booking</span></div></div>
     <div class="work"><div class="im"><img src="img/ironpeak-fitness.jpg" alt="IronPeak fitness landing page" loading="lazy" width="1280" height="769"></div><div class="meta"><h4>IronPeak Fitness</h4><span>Gym · pricing</span></div></div>
@@ -379,30 +337,23 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
     <a class="work" href="img/cv-sample-2.jpg" target="_blank" rel="noopener"><div class="im cvim"><img src="img/cv-sample-2.jpg" alt="Marketing CV design" loading="lazy" width="900" height="1273"></div><div class="meta"><h4>Marketing CV</h4><span>ATS-friendly</span></div></a>
    </div>
   </div>
-  <p class="note">All projects shown are concept designs created to demonstrate my work.</p>
- </div>
-</section>
-
-<section id="calc">
- <div class="wrap">
-  <div class="head c rv">
-   <div class="eyebrow">01 · Service samples</div>
-   <h2>Live sample: website calculator</h2>
-   <p class="lead">Move the sliders and switch tabs. This is exactly what your visitors would use on your website.</p>
-  </div>
-  <div class="demo rv">
+  <div class="row rv" id="calc">
+   <div class="row-h"><h3>Website calculator <small>live sample · try it</small></h3></div>
+   <div class="demo rv">
    <iframe id="calcframe" src="calculators/?embed=1" title="Live calculator demo" loading="lazy"></iframe>
   </div>
   <p class="note" style="text-align:center">Works on WordPress, Shopify, Wix and Squarespace · from $30 · <a href="calculators/" style="color:#FFD36E">Open full screen ↗</a></p>
+  </div>
+  <p class="note">All samples are concept or demo projects created to show my work. I build with clean HTML, CSS and JavaScript using modern AI-assisted tools, and I test every project on phone and desktop.</p>
  </div>
 </section>
 
 <section id="case-studies">
  <div class="wrap">
   <div class="head rv">
-   <div class="eyebrow">02 · Case studies</div>
+   <div class="eyebrow">02</div>
    <h2>Case studies</h2>
-   <p class="lead">Problem, process, design decisions and results for three projects.</p>
+   <p class="lead">Three projects explained step by step: the problem, my process, design decisions and the result.</p>
   </div>
   <div class="cases">
    <a class="case rv" href="case-studies/#restaurant"><div class="im"><img src="img/sultan-istanbul.jpg" alt="Sultan Istanbul case study" loading="lazy" width="1280" height="769"></div><div class="body"><small>01 · Restaurant website</small><h3>Sultan Istanbul</h3><p>A menu customers can order from on WhatsApp in two taps, with zero commission.</p><span class="read">Read case study →</span></div></a>
@@ -415,7 +366,7 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
 <section id="testimonials" style="padding-top:40px">
  <div class="wrap">
   <div class="head c rv">
-   <div class="eyebrow">03 · Testimonials</div>
+   <div class="eyebrow">03</div>
    <h2>Testimonials</h2>
    <p class="lead">This section shows how client reviews will appear. The reviews below are sample content, not real clients.</p>
   </div>
@@ -425,42 +376,6 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
    <figure class="tst rv"><span class="smp">Sample</span><div class="stars">★★★★★</div><blockquote>"The quote calculator matches our prices exactly and works on our WordPress site. No more monthly plugin fees."</blockquote><figcaption><i>S</i><span><b>Service business owner</b>Website calculator</span></figcaption></figure>
   </div>
   <p class="note" style="text-align:center">Sample testimonials for demonstration. Real client reviews from Fiverr will replace them.</p>
- </div>
-</section>
-
-<section id="process">
- <div class="wrap">
-  <div class="head rv">
-   <div class="eyebrow">Process</div>
-   <h2>How a project works</h2>
-  </div>
-  <div class="steps">
-   <div class="step rv"><span class="n">01</span><h3>Tell me about it</h3><p>Share your business, goal, logo and content. I reply with a clear plan and price.</p></div>
-   <div class="step rv"><span class="n">02</span><h3>I design & build</h3><p>A custom design for your brand, built with clean, fast code. Never a template.</p></div>
-   <div class="step rv"><span class="n">03</span><h3>You review</h3><p>Tell me what to change. Revisions are included until you're happy.</p></div>
-   <div class="step rv"><span class="n">04</span><h3>Go live</h3><p>You get the final files and help putting everything online.</p></div>
-  </div>
-  <div class="why">
-   <div class="tile rv"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Fast delivery</h3><p>Landing pages in 24 hours, bigger projects in days, not weeks.</p></div>
-   <div class="tile rv"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><h3>Tested before delivery</h3><p>Every page and calculator is checked on phone and desktop with real numbers.</p></div>
-   <div class="tile rv"><div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Honest and clear</h3><p>You know exactly what you get before you pay. Safe payment through Fiverr.</p></div>
-  </div>
- </div>
-</section>
-
-<section id="faq" style="padding-top:40px">
- <div class="wrap">
-  <div class="head c rv">
-   <div class="eyebrow">FAQ</div>
-   <h2>Questions</h2>
-  </div>
-  <div class="faq">
-   <div class="q rv"><button aria-expanded="false">Will it work on mobile phones?<i>+</i></button><div class="a"><div><p>Yes. Everything I build is fully responsive and tested on phones, tablets and desktops before delivery.</p></div></div></div>
-   <div class="q rv"><button aria-expanded="false">How do you build your projects?<i>+</i></button><div class="a"><div><p>I hand-build with clean HTML, CSS and JavaScript, using modern AI-assisted tools to work fast. I personally test every page and calculator before delivery.</p></div></div></div>
-   <div class="q rv"><button aria-expanded="false">Do you use WordPress?<i>+</i></button><div class="a"><div><p>No page builders, so your site stays light, fast and cheap to host. Calculators can still be added to WordPress, Shopify, Wix or Squarespace sites.</p></div></div></div>
-   <div class="q rv"><button aria-expanded="false">Can you put my website online?<i>+</i></button><div class="a"><div><p>Yes. Hosting setup is included in bigger packages. You buy your own domain name, and I help you connect it.</p></div></div></div>
-   <div class="q rv"><button aria-expanded="false">How do I order?<i>+</i></button><div class="a"><div><p>Message me on Fiverr with your idea. I'll reply quickly and suggest the best package. Payment is safe through Fiverr.</p></div></div></div>
-  </div>
  </div>
 </section>
 
@@ -479,7 +394,7 @@ footer nav{display:flex;gap:22px}footer nav a:hover{color:var(--text)}
 <footer>
  <div class="wrap">
   <a href="#" class="logo"><img src="img/icon.png" alt="">DesignSpark Studio</a>
-  <nav><a href="#services">Services</a><a href="#work">Work</a><a href="case-studies/">Case studies</a><a href="calculators/">Calculators</a><a href="#faq">FAQ</a></nav>
+  <nav><a href="#work">Service samples</a><a href="#case-studies">Case studies</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></nav>
   <div>© 2026 DesignSpark Studio · Majid Khan · Pakistan</div>
  </div>
 </footer>
@@ -491,14 +406,9 @@ addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>20),{passive:tru
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*60+'ms';io.observe(el)});
 
-const r=document.getElementById('mr'),mv=document.getElementById('mv'),mt=document.getElementById('mt');
-let shown=186,raf;
-function upd(){const v=+r.value;r.style.setProperty('--p',((v-r.min)/(r.max-r.min)*100)+'%');mv.textContent=v.toLocaleString('en-US')+' sq ft';
- const to=Math.round(49+v*0.045+56);cancelAnimationFrame(raf);const from=shown,t0=performance.now();
- const st=()=>{const k=Math.min(1,Math.max(0,(performance.now()-t0)/350)),e=1-Math.pow(1-k,3);shown=from+(to-from)*e;mt.textContent='$'+Math.round(shown).toLocaleString('en-US');if(k<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st);}
-r.addEventListener('input',upd);upd();
 
-document.querySelectorAll('.row').forEach(row=>{const rail=row.querySelector('.rail'),[pv,nx]=row.querySelectorAll('.arrows button');
+
+document.querySelectorAll('.row').forEach(row=>{if(!row.querySelector('.rail'))return;const rail=row.querySelector('.rail'),[pv,nx]=row.querySelectorAll('.arrows button');
  const st=()=>{pv.disabled=rail.scrollLeft<5;nx.disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-5};
  row.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>rail.scrollBy({left:+b.dataset.d*(rail.querySelector('.work').offsetWidth+18),behavior:'smooth'})));
  rail.addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st();});
