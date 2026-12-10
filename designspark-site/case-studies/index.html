@@ -60,8 +60,8 @@ a{color:inherit;text-decoration:none}
 .blk + .blk{margin-top:34px}
 .decisions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:50px}
 .dc{background:linear-gradient(180deg,var(--s2),var(--s1));border:1px solid var(--line);border-radius:18px;padding:22px}
-.dc i{font-style:normal;font-size:22px}
-.dc b{display:block;margin:10px 0 6px;font-size:17px;letter-spacing:-.2px}
+.dc .lbl{font-size:11px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;color:#FFB067}
+.dc b{display:block;margin:8px 0 6px;font-size:17px;letter-spacing:-.2px}
 .dc p{color:var(--muted);font-size:14.5px}
 .shots{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:40px;align-items:start}
 .shots figure{border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:#111}
@@ -102,7 +102,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <main class="wrap">
  <section class="top">
-  <div class="eyebrow">✦ Case studies</div>
+  <div class="eyebrow">Case studies</div>
   <h1>How I <span class="serif og">think</span> and build</h1>
   <p>Three projects, start to finish: the problem, the goal, my process, the design decisions and the final result.</p>
   <div class="toc">
@@ -116,7 +116,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  <section class="cs" id="restaurant">
   <div class="cs-head">
    <span class="num">Case study 01</span>
-   <h2>Sultan Istanbul: a restaurant website that <span class="serif og">takes orders</span></h2>
+   <h2>Sultan Istanbul: a restaurant website that takes orders</h2>
    <p class="sum">A full restaurant website for a Turkish restaurant on GT Road, Haripur, where customers browse the whole menu and send their order straight to WhatsApp.</p>
   </div>
   <div class="meta">
@@ -146,9 +146,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 
   <div class="decisions">
-   <div class="dc"><i>🎨</i><b>Ottoman palace feel</b><p>Deep maroon, gold and serif headings match the restaurant's Turkish interior and feel premium.</p></div>
-   <div class="dc"><i>📱</i><b>Thumb-friendly bar</b><p>A fixed bottom bar on phones: Menu, Map, Call and Order are always one tap away.</p></div>
-   <div class="dc"><i>اردو</i><b>Bilingual name</b><p>The name appears in English and Urdu, so it feels local and familiar to Haripur customers.</p></div>
+   <div class="dc"><span class="lbl">Design decision</span><b>Ottoman palace feel</b><p>Deep maroon, gold and serif headings match the restaurant's Turkish interior and feel premium.</p></div>
+   <div class="dc"><span class="lbl">Design decision</span><b>Thumb-friendly bar</b><p>A fixed bottom bar on phones: Menu, Map, Call and Order are always one tap away.</p></div>
+   <div class="dc"><span class="lbl">Design decision</span><b>Bilingual name</b><p>The name appears in English and Urdu, so it feels local and familiar to Haripur customers.</p></div>
   </div>
 
   <div class="shots">
@@ -172,7 +172,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  <section class="cs" id="landing">
   <div class="cs-head">
    <span class="num">Case study 02</span>
-   <h2>BrightSmile Dental: a landing page that <span class="serif og">books visits</span></h2>
+   <h2>BrightSmile Dental: a landing page that books visits</h2>
    <p class="sum">A one-page website for a family dental clinic, designed with a single goal: turn visitors into consultation requests.</p>
   </div>
   <div class="meta">
@@ -201,9 +201,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 
   <div class="decisions">
-   <div class="dc"><i>🩵</i><b>Calm teal & white</b><p>Soft colours feel clean and medical without feeling cold or scary.</p></div>
-   <div class="dc"><i>😁</i><b>A real smile up front</b><p>A happy patient photo shows the result people want, not dental tools.</p></div>
-   <div class="dc"><i>🏷️</i><b>Floating info chips</b><p>"Open Saturdays" and "Pain-free treatment" answer common worries at a glance.</p></div>
+   <div class="dc"><span class="lbl">Design decision</span><b>Calm teal & white</b><p>Soft colours feel clean and medical without feeling cold or scary.</p></div>
+   <div class="dc"><span class="lbl">Design decision</span><b>A real smile up front</b><p>A happy patient photo shows the result people want, not dental tools.</p></div>
+   <div class="dc"><span class="lbl">Design decision</span><b>Floating info chips</b><p>"Open Saturdays" and "Pain-free treatment" answer common worries at a glance.</p></div>
   </div>
 
   <div class="shots">
@@ -226,7 +226,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  <section class="cs" id="calculator">
   <div class="cs-head">
    <span class="num">Case study 03</span>
-   <h2>Instant Quote: a website calculator, <span class="serif og">tested to the last number</span></h2>
+   <h2>Instant Quote: a website calculator, tested to the last number</h2>
    <p class="sum">Embeddable calculators (cleaning quote, marketing ROI, calorie & macros) that give website visitors a live price, with no monthly plugin fees.</p>
   </div>
   <div class="meta">
@@ -255,9 +255,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 
   <div class="decisions">
-   <div class="dc"><i>🐞</i><b>Unit toggle bug</b><p>Clicking "lbs" twice converted the weight again (180 → 350 lbs). Fixed so active buttons are ignored and exact values are kept.</p></div>
-   <div class="dc"><i>🐞</i><b>Animation bug</b><p>On some phones the counting animation produced a huge wrong number. Fixed the timer so it can never run backwards.</p></div>
-   <div class="dc"><i>🐞</i><b>Small screens</b><p>With large phone text, the calculator was cut off. Rebuilt the layout to fit every width from 240px to 1280px.</p></div>
+   <div class="dc"><span class="lbl">Bug 1</span><b>Unit toggle bug</b><p>Clicking "lbs" twice converted the weight again (180 → 350 lbs). Fixed so active buttons are ignored and exact values are kept.</p></div>
+   <div class="dc"><span class="lbl">Bug 2</span><b>Animation bug</b><p>On some phones the counting animation produced a huge wrong number. Fixed the timer so it can never run backwards.</p></div>
+   <div class="dc"><span class="lbl">Bug 3</span><b>Small screens</b><p>With large phone text, the calculator was cut off. Rebuilt the layout to fit every width from 240px to 1280px.</p></div>
   </div>
 
   <div class="shots">
